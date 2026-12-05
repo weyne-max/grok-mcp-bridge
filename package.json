@@ -1,0 +1,27 @@
+{
+  "name": "grok-mcp-bridge",
+  "version": "0.1.4",
+  "description": "Lightweight JSON-RPC 2.0 Model Context Protocol (MCP) stdio server bridging xAI Grok reasoning, structured diff critique, and architecture verification into terminal & IDE coding agents.",
+  "type": "module",
+  "bin": {
+    "grok-mcp-bridge": "./src/cli.mjs"
+  },
+  "main": "./src/server.mjs",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "node ./src/cli.mjs"
+  },
+  "keywords": [
+    "grok",
+    "xai",
+    "mcp",
+    "model-context-protocol",
+    "coding-agent",
+    "grok-build"
+  ],
+  "author": "James Weyme (@kinchuan_)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
